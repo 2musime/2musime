@@ -55,11 +55,5 @@ I build and integrate robust systems to empower existing apps with AI... Committ
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=2musime)](https://git.io/streak-stats)
 
-### 📈 Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=2musime&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
-
 ---
 <p align="center"><i>⭐️ From <a href="https://github.com/2musime">2musime</a></i></p>
