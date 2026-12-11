@@ -1,59 +1,23 @@
-<p align="center">
-  <a href="https://github.com/2musime">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=602&text=Hello!%20I'm%20David" alt="Hello! I&#39;m David" />
-  </a>
-</p>
+# Hi, I'm David
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=415&height=44&lines=AI%20%26%20Automation%20Developer" alt="Typing headlines" />
-</p>
+I'm a software developer based in Rwanda, focused on applied AI, backend development, and automation.
 
-### 🚀 About Me
+I enjoy turning practical problems into usable software, from system design to deployment. I'm particularly interested in self-hosted AI applications, local model inference, and privacy-conscious software.
 
-I build and integrate robust systems to empower existing apps with AI... Committed to making AI useful for business operations by using AI to save time and resources.
+### Selected projects
 
-🔭 &nbsp;I'm currently working on **communications solutions**  
-🌱 &nbsp;I'm currently learning **making faster solutions with compiled programming languages**  
-👯 &nbsp;I'm looking to collaborate on **projects that solve people's problems.**  
-💬 &nbsp;Ask me about **Generative AI, AI-Powered workflows, Backend, Desktop apps,...**  
-😄 &nbsp;Pronouns: **He/Him**
+- **[Open RAG Engine](https://github.com/2musime/open-rag-engine)**: An open-source, self-hostable RAG engine for building knowledge-based AI assistants with cited answers.
+- **[Textaudible](https://github.com/2musime/textaudible)**: A free desktop application for generating narration audio using offline AI inference.
 
-### 🛠️ Tech Stack
+### Technologies
 
-<p align="left">
+- **Backend:** Python, FastAPI, PostgreSQL
+- **Frontend:** TypeScript, React, Astro
+- **Applied AI:** RAG, LLM integration, ONNX Runtime
+- **Infrastructure:** Docker, Linux, Caddy
 
-### Programming Languages
-- JavaScript, TypeScript, Python, C++, Rust
+Currently learning Rust and deepening my knowledge of software architecture and systems programming.
 
+### Connect
 
-### Frontend Development
-- HTML5/CSS3, React, Tailwind CSS
-
-
-### Backend Development
-- FastAPI
-
-
-### Databases & Caching
-- PostgreSQL. MySQL, Redis
-
-### Development Tools & Version Control
-- Git - GitHub - Visual Studio Code
-
-
-### Others
-- Postman, Figma, Docker, Vercel, Linux
-
-### 🔗 Connect With Me
-
-<p align="left">
-  <a href="https://linkedin.com/in/tumusime-david"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:tumusimedavid14@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-### 📊 GitHub Stats
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=2musime)](https://git.io/streak-stats)
-
----
-<p align="center"><i>⭐️ From <a href="https://github.com/2musime">2musime</a></i></p>
+[LinkedIn](https://www.linkedin.com/in/tumusime-david)
