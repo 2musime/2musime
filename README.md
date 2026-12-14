@@ -1,6 +1,6 @@
 # Hi, I'm David
 
-I'm a software developer based in Rwanda, focused on applied AI, backend development, and automation.
+I'm a software developer based in Kigali-Rwanda, focused on applied AI, backend development, and automation.
 
 I enjoy turning practical problems into usable software, from system design to deployment. I'm particularly interested in self-hosted AI applications, local model inference, and privacy-conscious software.
 
